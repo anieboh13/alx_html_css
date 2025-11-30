@@ -1,0 +1,270 @@
+html {
+  font-family: "Source Sans Pro", sans-serif;
+
+}
+
+
+.hero-wrapper {
+  background-image: url(images/Object.png);
+  background-size: 1440px 1055px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-color: #071629;
+
+}
+
+
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-family: "Source Sans Pro", sans-serif;
+  padding: 0 30px;
+  font-size: small;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+}
+
+.first {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+div h1 {
+  font-size: 4em;
+  font-family: "Source Sans Pro", sans-serif;
+}
+
+div span {
+  padding: 0 30px;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: medium;
+}
+
+.btn {
+  display: block;
+  font-family: "Source Sans Pro", sans-serif;
+  padding: 20px 30px;
+  border-radius: 30px;
+  background-color: #c570ff;
+  border: none;
+  color: white;
+  cursor: pointer;
+  box-shadow: black;
+}
+
+.pros {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.learn p {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.sub-pros div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0px 50px;
+}
+
+.sub-pros {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.pros p {
+  text-align: center;
+}
+
+.pros h3 {
+  padding: 0px;
+  margin: 0px;
+}
+
+/* .learn p {
+  color: #c570ff;
+  font-weight: bold;
+  font-size: 25px;
+} */
+
+.quote {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #C271FF;
+}
+
+.blockquote {
+  text-align: left;
+}
+
+.blockquote p {
+  padding: 0px 40px;
+}
+.blockquote h3 {
+  padding: 0px 40px;
+}
+
+.most-popular {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.tutorial-vids {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.tutorial-vids p {
+  font-size: 15px;
+  padding: 0px 10px;
+}
+
+.tutorial-vids h3 {
+  padding: 0px 10px;
+}
+
+.video {
+  padding: 20px;
+}
+
+.video h4 {
+  padding: 0px 10px;
+  color: #c570ff;
+}
+
+.video-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.author {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 0px 10px;
+}
+
+.author-img {
+  width: 40px;
+}
+
+.img-container {
+  position: relative;
+  display: inline-block;
+}
+
+.play-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 70px;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+}
+
+.ratings {
+  display: flex;
+  justify-content: space-between;
+  padding: 0px 10px;
+}
+
+.ratings img {
+  object-fit: none;
+  max-width: 100%;
+  height: auto;
+}
+
+.ratings p {
+  color: #c570ff;
+}
+
+.membership {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.membership-comments {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.m-comments {
+  padding: 50px;
+}
+
+.FAQ1 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.FAQ2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.FAQ3 {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  max-width: 400px;
+  padding: 50px;
+}
+
+.FAQ {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+footer {
+  background-color: #071729;
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  justify-content: space-between;
+  padding: 70px 100px;
+}
+
+.main-footer {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.main-footer p {
+  text-align: center;
+  color: #323F4F;
+}
+
